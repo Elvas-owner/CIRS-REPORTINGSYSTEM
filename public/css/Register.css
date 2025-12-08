@@ -1,0 +1,50 @@
+:root {
+  --cirs-primary: #0d3559;
+  --cirs-bg: #e2e8f0;
+}
+
+body {
+  background-color: var(--cirs-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.register-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 550px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.register-card img {
+  width: 120px;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--cirs-primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.switch-link {
+  text-align: center;
+  margin-top: 1.5rem;
+}

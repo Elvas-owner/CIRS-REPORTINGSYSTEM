@@ -1,0 +1,252 @@
+  :root {
+      --cirs-primary: #1B1931;   /* Dark navy */
+      --cirs-accent: #FDBF2D;    /* Yellow gold */
+      --cirs-muted: #6c757d;     /* Gray text */
+      --cirs-bg: #ffffff;        /* White background (no peach) */
+      --cirs-surface: #ffffff;   /* White for cards/sections */
+      --cirs-light-gray: #EFEFEF;/* Light gray for stats */
+    }
+
+    body {
+      background-color: var(--cirs-bg); /* White background */
+    }
+
+    /* Smooth scroll */
+    html { scroll-behavior: smooth; }
+
+    /* Navbar */
+    .navbar { background-color: var(--cirs-primary); }
+    .navbar-brand img { width: 56px; height: 56px; }
+    .nav-link { color: white !important; }
+    .navbar-nav .nav-link.active {
+      font-weight: bold;
+      color: var(--cirs-accent) !important;
+    }
+    .navbar-toggler { border: none; }
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    /* Navbar Brand Text */
+    .navbar-brand span {
+      color: #ffffff;   /* White */
+      font-weight: 500; /* Optional boldness */
+    }
+
+    /* Navbar Buttons */
+     .nav-buttons {
+     display: flex;
+     gap: 10px;
+    }
+
+    .btn-login {
+      background-color: #ffffff;
+      color: #1B1931;          /* dark navy text */
+      border: 1px solid #ffffff;
+      padding: 6px 18px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+    .btn-login:hover {
+      background-color: #f0f0f0;
+      color: #000000;
+    }
+
+    .btn-register {
+      background-color: transparent;
+      color: #ffffff;
+      border: 1px solid #ffffff;
+      padding: 6px 18px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+    .btn-register:hover {
+      background-color: #ffffff;
+      color: #1B1931;
+    }
+
+    /* Special Hero Buttons */
+    .btn-get-started {
+      background-color: var(--cirs-primary);
+      color: #ffffff;
+      border: 1px solid var(--cirs-primary);
+    }
+    .btn-get-started:hover {
+      background-color: #0f0e23;
+    }
+    .btn-learn-more {
+      background-color: #ffffff;
+      color: var(--cirs-primary);
+      border: 1px solid var(--cirs-primary);
+    }
+    .btn-learn-more:hover {
+      background-color: var(--cirs-primary);
+      color: #ffffff;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background-color: var(--cirs-surface); /* white background */
+      padding: 80px 24px;
+    }
+
+    .hero-section img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    /* Hero Text */
+    .hero-text h2 {
+      font-weight: bold;
+      font-size: 2.5rem;
+      color: var(--cirs-primary); /* dark navy for "Empower Your" */
+    }
+    .hero-text h2 span {
+      color: var(--cirs-accent); /* gold for "Community" */
+    }
+    .hero-text p {
+      color: var(--cirs-muted); /* dark gray */
+      font-size: 1.1rem;
+      margin-top: 15px;
+      margin-bottom: 25px;
+    }
+
+    /* Hero Buttons */
+    .hero-buttons .btn-primary {
+      background-color: var(--cirs-primary); /* dark navy */
+      border: none;
+      color: #ffffff; /* white text */
+      font-weight: 600;
+      padding: 10px 22px;
+      border-radius: 6px;
+      margin-right: 10px;
+    }
+    .hero-buttons .btn-primary:hover {
+      background-color: #0f0e23; /* darker navy */
+    }
+
+    .hero-buttons .btn-outline-dark {
+      border: 1px solid var(--cirs-primary);
+      color: var(--cirs-primary);
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .hero-buttons .btn-outline-dark:hover {
+      background-color: var(--cirs-primary);
+      color: #ffffff;
+    }
+
+    /* Why Section */
+    .why-section {
+      background-color: var(--cirs-primary);
+      color: #fff;
+      border-radius: 0;
+      padding: 48px 0;
+    }
+
+    /* Features Section */
+    .text-muted { color: var(--cirs-muted) !important; }
+
+    /* Stats Section */
+    .stats-band {
+      background-color: var(--cirs-light-gray);
+    }
+    .stats-band .display-6 {
+      color: var(--cirs-primary);
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background-color: var(--cirs-primary);
+      color: #ffffff;
+    }
+
+    /* Works Section */
+    .works-section {
+      background-color: var(--cirs-bg);
+      color: var(--cirs-primary);
+    }
+    .work-card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      height: 100%;
+      color: var(--cirs-primary);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--cirs-primary);
+      color: #cbd5e1;
+    }
+    .site-footer a { color: #e2e8f0; text-decoration: none; }
+    .site-footer a:hover { text-decoration: underline; }
+    .footer-bottom {
+      background-color: #0f0e23;
+      color: #cbd5e1;
+    }
+    
+    /* Modals */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1050;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-content {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal-content h2 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: var(--cirs-primary);
+    }
+    .form-group { margin-bottom: 15px; text-align: left; }
+    .form-group input, .form-group select {
+      width: 100%; padding: 8px;
+      border: 1px solid #ccc; border-radius: 6px;
+    }
+    .login-btn, .register-btn {
+      width: 100%; background: var(--cirs-primary); color: white;
+      border: none; padding: 10px;
+      border-radius: 6px; margin-top: 10px;
+    }
+    .close {
+      position: absolute; top: 10px; right: 15px;
+      font-size: 20px; cursor: pointer;
+    }
+    .switch-link { margin-top: 15px; font-size: 14px; }
+    .extra-links, .footer-links {
+      display: flex; justify-content: space-between;
+      font-size: 13px; margin-top: 10px;
+    }
+    .loginguest-btn {
+      width: 100%;
+      padding: 10px;
+      background-color: #5a9bd5;   /* light blue */
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .loginguest-btn:hover {
+      background-color: #4a8ac4;   /* darker blue on hover */
+    }
