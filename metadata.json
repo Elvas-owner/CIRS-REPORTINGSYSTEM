@@ -1,0 +1,6 @@
+{
+  "name": "CIRS - Community Infrastructure Reporting System",
+  "description": "A comprehensive community infrastructure reporting and tracking platform for citizens, guests, administrators, and super administrators.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,21 +1,23 @@
-import defaultTheme from 'tailwindcss/defaultTheme';
-import forms from '@tailwindcss/forms';
-
 /** @type {import('tailwindcss').Config} */
 export default {
-    content: [
-        './vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php',
-        './storage/framework/views/*.php',
-        './resources/views/**/*.blade.php',
-    ],
-
-    theme: {
-        extend: {
-            fontFamily: {
-                sans: ['Figtree', ...defaultTheme.fontFamily.sans],
-            },
-        },
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        cirs: {
+          primary: '#1B1931',
+          primaryDark: '#121024',
+          accent: '#FDBF2D',
+          accentHover: '#E5AA24',
+          surface: '#FFFFFF',
+          lightGray: '#F3F4F6',
+          muted: '#6B7280',
+        }
+      }
     },
-
-    plugins: [forms],
-};
+  },
+  plugins: [],
+}
